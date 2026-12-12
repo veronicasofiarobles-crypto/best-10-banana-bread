@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Best $10 Banana Bread Recipe</title>
+<meta name="description" content="The gooiest banana bread with a Pasta Mantecol swirl and mousse frosting — step by step, with checklists and timers. Made for $10.">
+<meta name="theme-color" content="#2c5aa0">
+<meta property="og:title" content="Best $10 Banana Bread Recipe">
+<meta property="og:description" content="The gooiest banana bread, step by step, with timers. Made for $10.">
+<meta property="og:image" content="img/loaves.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Quicksand:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Caveat:wght@500;700&family=Courier+Prime&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ece3d2; --cream:#f5eedf; --blue:#2c5aa0; --blue-d:#234a85;
+  --butter:#f2d07a; --butter-d:#e2b955; --green:#4b6a38; --green-d:#3d5a2d;
+  --tomato:#b8352b; --ink:#2a2820; --brown:#7a4a22; --muted:#6b6455;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Quicksand,system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+/* film grain over everything, like an old printed poster */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;opacity:.22;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.mono{font-family:"Courier Prime",monospace;letter-spacing:.04em}
+.script{font-family:Yellowtail,cursive;font-weight:400}
+
+/* ---------- HERO (blue poster) ---------- */
+.hero{background:var(--blue);color:var(--cream);padding:34px 0 70px;position:relative;overflow:hidden}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+.topbar .mono{font-size:13px;opacity:.85;text-transform:uppercase}
+.lang{display:flex;align-items:center;gap:8px;background:rgba(245,238,223,.12);border:1.5px solid rgba(245,238,223,.45);border-radius:999px;padding:4px 6px 4px 12px}
+.lang select{background:transparent;color:var(--cream);border:0;font:600 15px Quicksand;padding:4px 2px;outline:none;cursor:pointer}
+.lang select option{color:var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.logo{font-size:clamp(54px,9vw,104px);line-height:.95;margin:0;color:var(--cream);transform:rotate(-3deg);transform-origin:left}
+.logo small{display:block;font-size:.42em;opacity:.95}
+.underline{display:block;height:14px;margin:6px 0 22px;max-width:440px;border-top:3px solid var(--cream);border-bottom:3px solid var(--cream);transform:rotate(-3deg);transform-origin:left;opacity:.95}
+.tagline{font-size:clamp(20px,2.4vw,26px);font-weight:600;line-height:1.3;margin:10px 0 14px;max-width:470px}
+.intro{opacity:.92;max-width:470px;margin:0 0 26px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--butter);color:var(--ink);font-weight:700;border:0;border-radius:999px;padding:14px 26px;font-size:17px;text-decoration:none;box-shadow:0 4px 0 var(--butter-d);transition:transform .1s}
+.cta:active{transform:translateY(3px);box-shadow:0 1px 0 var(--butter-d)}
+.photo{position:relative;background:var(--cream);padding:14px 14px 54px;transform:rotate(2.5deg);box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.photo img{aspect-ratio:4/5;object-fit:cover;width:100%;filter:saturate(1.05) contrast(1.03)}
+.photo figcaption{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-family:Caveat,cursive;font-size:26px;color:var(--brown)}
+.tape{position:absolute;width:110px;height:30px;background:rgba(242,208,122,.75);top:-12px;left:50%;transform:translateX(-50%) rotate(-4deg)}
+.price-badge{position:absolute;right:-18px;top:-26px;width:112px;height:112px;border-radius:50%;background:var(--tomato);color:var(--cream);display:grid;place-items:center;text-align:center;transform:rotate(12deg);box-shadow:0 6px 0 rgba(0,0,0,.18);border:3px dashed rgba(245,238,223,.7)}
+.price-badge b{font:700 40px/1 Oswald;display:block}
+.price-badge span{font:600 11px Quicksand;letter-spacing:.12em;text-transform:uppercase}
+.plates{position:absolute;bottom:-40px;left:-30px;display:flex;gap:16px;opacity:.9}
+.plate{width:90px;height:90px;border-radius:50%;background:var(--butter);box-shadow:inset 0 0 0 10px #f5dc98}
+.plate.jam{background:radial-gradient(circle,#8e2a22 0 52%,var(--butter) 53%);}
+
+/* ---------- STATS strip ---------- */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);background:var(--butter);border-bottom:2px solid var(--ink)}
+.stat{padding:16px 10px;text-align:center;border-right:2px dashed rgba(42,40,32,.35)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font:600 26px/1.1 Oswald}
+.stat span{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#5a4a20}
+
+/* ---------- Tomato-style title ---------- */
+.titleblock{padding:70px 0 40px;text-align:center}
+.paren{font:700 clamp(54px,11vw,128px)/1 Oswald;color:var(--green-d);letter-spacing:-.01em;display:inline-flex;align-items:center;gap:.12em;position:relative;margin:0}
+.paren .p{font-weight:500;font-size:1.05em;transform:scaleY(1.15)}
+.paren .sup{position:absolute;top:-6px;left:22%;font:500 15px Quicksand;color:var(--ink);text-align:left;line-height:1.15}
+.paren .sup em{font-style:normal;font:600 20px Oswald;margin-left:6px;vertical-align:top}
+.paren .sub{position:absolute;right:16%;bottom:-18px;font:500 14px Quicksand;color:var(--ink)}
+.texture-tags{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.pill{border:1.5px solid var(--ink);border-radius:999px;padding:4px 14px;font:600 13px Quicksand;text-transform:uppercase;letter-spacing:.06em}
+.titleblock p.lede{max-width:560px;margin:22px auto 0;font-weight:600}
+
+/* ---------- Sticky progress ---------- */
+.progress-bar{position:sticky;top:0;z-index:50;background:rgba(236,227,210,.94);backdrop-filter:blur(6px);border-bottom:2px solid var(--ink)}
+.progress-bar .wrap{display:flex;align-items:center;gap:16px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.track{flex:1;min-width:140px;height:14px;border:2px solid var(--ink);border-radius:999px;overflow:hidden;background:var(--cream)}
+.fill{height:100%;width:0;background:repeating-linear-gradient(45deg,var(--butter) 0 10px,var(--butter-d) 10px 20px);transition:width .4s}
+.progress-label{font-weight:700;font-size:15px;white-space:nowrap}
+.chip-btn{border:2px solid var(--ink);background:var(--cream);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;display:inline-flex;gap:6px;align-items:center}
+.chip-btn[aria-pressed="true"]{background:var(--green);color:var(--cream);border-color:var(--green)}
+
+/* ---------- Section headings ---------- */
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:0 0 18px;flex-wrap:wrap}
+.sec-head h2{margin:0;font:400 clamp(40px,6vw,62px)/1 Yellowtail}
+.sec-head .mono{font-size:13px;text-transform:uppercase}
+
+/* ---------- Ingredients (green + scalloped card) ---------- */
+.gather{background:var(--green);color:var(--cream);padding:60px 0 80px}
+.gather .sec-head h2{color:var(--cream)}
+.gather .hint{margin:-6px 0 34px;opacity:.9}
+.card{background:var(--cream);color:var(--ink);border-radius:4px;position:relative;padding:44px 34px 34px}
+.card.scallop::before{content:"";position:absolute;left:0;right:0;top:-1px;height:16px;
+  background:radial-gradient(circle at 50% 0,var(--green) 13px,transparent 13.5px) 0 0/30px 16px repeat-x}
+.cols{display:grid;grid-template-columns:1.35fr 1fr;gap:40px}
+.group{margin-bottom:26px}
+.group h3{font:600 20px Oswald;text-transform:uppercase;letter-spacing:.05em;margin:0 0 6px;color:var(--green-d);display:flex;align-items:center;gap:10px}
+.group h3 .count{font:600 12px Quicksand;color:var(--muted);letter-spacing:.04em}
+.checklist{list-style:none;margin:0;padding:0}
+.checklist li{border-bottom:1.5px dashed rgba(42,40,32,.22)}
+.checklist label{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:11px 2px;cursor:pointer;align-items:start}
+.checklist input{position:absolute;opacity:0;pointer-events:none}
+.box{width:24px;height:24px;border:2px solid var(--ink);border-radius:6px 8px 5px 7px;display:grid;place-items:center;margin-top:2px;background:#fffaf0;transition:background .15s}
+.box svg{width:18px;height:18px;stroke:var(--cream);stroke-width:3.2;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .25s}
+.checklist input:checked + .box{background:var(--green)}
+.checklist input:checked + .box svg{stroke-dashoffset:0}
+.checklist input:focus-visible + .box{outline:3px solid var(--butter-d);outline-offset:2px}
+.item-line b{font-weight:700}
+.item-line .qty{display:inline-block;font:600 14px Oswald;letter-spacing:.03em;background:var(--butter);padding:1px 8px;border-radius:4px;margin-right:6px}
+.item-line .note{display:block;font-size:14px;color:var(--muted)}
+.checklist input:checked ~ .item-line{opacity:.45;text-decoration:line-through;text-decoration-thickness:2px}
+.cost-note{margin-top:20px;padding:16px 18px;border:2px solid var(--ink);border-radius:10px;background:#fff6dd;font-weight:600;display:flex;gap:12px;align-items:center}
+.cost-note b{font:700 30px Oswald;color:var(--tomato)}
+
+/* ---------- Steps ---------- */
+.bake{padding:70px 0 40px}
+.steps{display:flex;flex-direction:column;gap:22px}
+.step{display:grid;grid-template-columns:86px 1fr;background:var(--cream);border:2px solid var(--ink);border-radius:var(--radius);overflow:hidden;position:relative;transition:transform .2s, box-shadow .2s, opacity .2s;
+  background-image:repeating-linear-gradient(transparent 0 31px,rgba(44,90,160,.10) 31px 32px)}
+.step-num{background:var(--blue);color:var(--cream);font:700 40px Oswald;display:flex;align-items:flex-start;justify-content:center;padding-top:20px;border-right:2px solid var(--ink)}
+.step-body{padding:20px 24px 22px}
+.phase{font:600 13px "Courier Prime",monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.step h3{font:600 26px/1.15 Oswald;margin:4px 0 8px}
+.step p{margin:0 0 14px}
+.tip{font:600 22px/1.2 Caveat,cursive;background:#fbe9a6;padding:10px 16px 12px;display:inline-block;transform:rotate(-.8deg);box-shadow:2px 3px 0 rgba(0,0,0,.08);margin:2px 0 16px;max-width:620px}
+.tip::before{content:"✎ ";}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{border:2px solid var(--ink);border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px;background:var(--cream);color:var(--ink);display:inline-flex;align-items:center;gap:8px;box-shadow:0 3px 0 var(--ink);transition:transform .08s, box-shadow .08s}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ink)}
+.btn.done-btn{background:var(--green);color:var(--cream)}
+.btn.timer-btn{background:var(--butter)}
+.btn.timer-btn.running{background:var(--tomato);color:var(--cream)}
+.btn.ghost{box-shadow:none;border-style:dashed;background:transparent}
+.countdown{font:700 28px Oswald;letter-spacing:.04em;min-width:86px}
+.countdown.low{color:var(--tomato)}
+.step.active{box-shadow:0 0 0 4px var(--butter),0 14px 30px rgba(0,0,0,.12);transform:translateY(-2px)}
+.step.active .step-num{background:var(--tomato)}
+.step.active::after{content:attr(data-now);position:absolute;top:14px;right:16px;font:700 12px Quicksand;letter-spacing:.1em;text-transform:uppercase;background:var(--tomato);color:var(--cream);padding:3px 10px;border-radius:999px}
+.step.done{opacity:.62}
+.step.done .step-num{background:var(--green)}
+.step.done h3{text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--tomato)}
+.stamp{display:none;position:absolute;right:24px;top:22px;border:3px solid var(--green);color:var(--green);font:700 22px Oswald;padding:2px 12px;transform:rotate(-10deg);letter-spacing:.1em;border-radius:6px;background:rgba(245,238,223,.6)}
+.step.done .stamp{display:block}
+.finish{display:none;margin:30px 0 0;text-align:center;background:var(--tomato);color:var(--cream);border-radius:var(--radius);padding:40px 24px;border:2px solid var(--ink)}
+.finish.show{display:block;animation:pop .5s ease}
+.finish h3{font:400 54px/1 Yellowtail;margin:0 0 8px}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+
+/* ---------- Storage + footer ---------- */
+.storage{padding:30px 0 70px}
+.store-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.store{border:2px solid var(--ink);border-radius:var(--radius);padding:24px;background:var(--cream)}
+.store h4{font:600 20px Oswald;text-transform:uppercase;margin:0 0 6px;letter-spacing:.05em}
+.store.b{background:var(--butter)}
+footer{background:var(--blue);color:var(--cream);padding:30px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer .script{font-size:34px}
+footer button{background:transparent;border:1.5px dashed var(--cream);color:var(--cream);border-radius:999px;padding:8px 16px;font-weight:700}
+
+/* ---------- Timer dock + alarm ---------- */
+.dock{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:80;display:flex;flex-direction:column;gap:8px;width:min(520px,calc(100% - 24px))}
+.dock-item{display:flex;align-items:center;gap:12px;background:var(--ink);color:var(--cream);border-radius:999px;padding:8px 10px 8px 18px;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.dock-item .name{flex:1;font-weight:700;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dock-item .t{font:700 22px Oswald;letter-spacing:.04em}
+.dock-item button{border:0;border-radius:999px;background:var(--cream);color:var(--ink);width:36px;height:36px;font-size:15px;display:grid;place-items:center}
+.dock-item button.go{background:var(--butter)}
+.alarm{position:fixed;inset:0;z-index:200;background:rgba(42,40,32,.6);display:none;place-items:center;padding:20px}
+.alarm.show{display:grid}
+.alarm-card{background:var(--cream);border:3px solid var(--ink);border-radius:20px;max-width:440px;width:100%;padding:34px 28px;text-align:center;animation:pop .3s}
+.alarm-card .big{font-size:64px;line-height:1;animation:ring .5s infinite alternate}
+.alarm-card h3{font:400 46px/1.05 Yellowtail;margin:10px 0}
+.alarm-card p{margin:0 0 22px;font-weight:600}
+@keyframes ring{from{transform:rotate(-12deg)}to{transform:rotate(12deg)}}
+.toast{position:fixed;top:70px;left:50%;transform:translateX(-50%) translateY(-20px);background:var(--ink);color:var(--cream);padding:10px 18px;border-radius:999px;font-weight:700;z-index:150;opacity:0;transition:.25s;pointer-events:none;font-size:15px}
+.toast.show{opacity:1;transform:translateX(-50%)}
+
+@media (max-width:820px){
+  .hero-grid,.cols,.store-grid{grid-template-columns:1fr}
+  .photo{max-width:380px;margin:20px auto 0}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stat:nth-child(3){border-right:0}
+  .stat:nth-child(n+4){border-top:2px dashed rgba(42,40,32,.35)}
+  .step{grid-template-columns:56px 1fr}
+  .step-num{font-size:28px}
+  .step-body{padding:18px 16px 18px}
+  .card{padding:40px 18px 24px}
+  .paren .sup{left:6%;top:-22px}
+  .paren .sub{right:6%}
+  .plates{display:none}
+  .stamp{top:auto;bottom:18px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <span class="mono" data-t="kicker"></span>
+      <label class="lang">🌐
+        <select id="langSel" aria-label="Language"></select>
+      </label>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1 class="logo script"><small data-t="logoTop"></small>banana bread</h1>
+        <span class="underline"></span>
+        <p class="tagline" data-t="tagline"></p>
+        <p class="intro" data-t="intro"></p>
+        <a class="cta" href="#gather"><span data-t="start"></span> ↓</a>
+      </div>
+      <figure class="photo">
+        <span class="tape"></span>
+        <div class="price-badge"><div><b>$10</b><span data-t="total"></span></div></div>
+        <img src="img/loaves.jpg" alt="" id="heroImg" width="1050" height="1400">
+        <figcaption data-t="photoCaption"></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="plates" aria-hidden="true"><div class="plate jam"></div><div class="plate"></div></div>
+</header>
+
+<section class="stats" id="stats"></section>
+
+<section class="titleblock">
+  <div class="wrap">
+    <h2 class="paren"><span class="sup" data-t="sup"></span><span class="p">(</span><span data-t="bigTitle"></span><span class="p">)</span><span class="sub mono">N° 10</span></h2>
+    <p class="lede" data-t="lede"></p>
+    <div class="texture-tags" id="tags"></div>
+  </div>
+</section>
+
+<div class="progress-bar">
+  <div class="wrap">
+    <span class="progress-label" id="progLabel"></span>
+    <div class="track"><div class="fill" id="progFill"></div></div>
+    <button class="chip-btn" id="wakeBtn" aria-pressed="false">☀ <span data-t="keepAwake"></span></button>
+  </div>
+</div>
+
+<section class="gather" id="gather">
+  <div class="wrap">
+    <div class="sec-head"><h2 data-t="gatherTitle"></h2><span class="mono" id="ingCount"></span></div>
+    <p class="hint" data-t="gatherHint"></p>
+    <div class="card scallop">
+      <div class="cols">
+        <div id="ingredients"></div>
+        <div>
+          <div class="group">
+            <h3><span data-t="toolsTitle"></span> <span class="count" id="toolCount"></span></h3>
+            <ul class="checklist" id="tools"></ul>
+          </div>
+          <div class="cost-note"><b>$10</b><span data-t="costNote"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bake" id="bake">
+  <div class="wrap">
+    <div class="sec-head"><h2 data-t="stepsTitle"></h2><span class="mono" data-t="ovenNote"></span></div>
+    <div class="steps" id="steps"></div>
+    <div class="finish" id="finish"><h3 data-t="finishTitle"></h3><p data-t="finishText"></p></div>
+  </div>
+</section>
+
+<section class="storage">
+  <div class="wrap">
+    <div class="sec-head"><h2 data-t="storeTitle"></h2></div>
+    <div class="store-grid">
+      <div class="store"><h4 data-t="unfrostedT"></h4><p data-t="unfrosted"></p></div>
+      <div class="store b"><h4 data-t="frostedT"></h4><p data-t="frosted"></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="script">best $10 banana bread</span>
+    <span class="mono" data-t="footer"></span>
+    <button id="resetBtn" data-t="reset"></button>
+  </div>
+</footer>
+
+<div class="dock" id="dock" aria-live="polite"></div>
+<div class="toast" id="toast" role="status"></div>
+<div class="alarm" id="alarm" role="alertdialog" aria-modal="true" aria-labelledby="alarmTitle">
+  <div class="alarm-card">
+    <div class="big">⏰</div>
+    <h3 id="alarmTitle"></h3>
+    <p id="alarmText"></p>
+    <button class="btn done-btn" id="alarmOk"></button>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   CONTENT — every language lives here. To add a language,
+   copy the "en" block, translate the strings, and add it to LANGS.
+   ============================================================ */
+const LANGS = { en:"English", es:"Español", pt:"Português", fr:"Français", it:"Italiano" };
+
+const TIMERS = [ // minutes per step; alerts fire at minute X *elapsed*
+  {min:5}, {min:5}, {min:2}, {min:3},
+  {min:48, alerts:[{at:42, key:"checkBake"}]},
+  {min:30, alerts:[{at:15, key:"turnOut"}]},
+  {min:3}
+];
+
+const T = {
+en:{
+  kicker:"Recipe N° 10 · made at home", logoTop:"best $10", tagline:"The gooiest banana bread you'll ever make — for ten dollars.",
+  intro:"Overripe bananas, a spoon of yogurt and a swirl of Pasta Mantecol. Tick things off as you go, start timers right from each step, and don't overthink it.",
+  start:"Let's bake", total:"total", photoCaption:"three loaves, one Sunday",
+  stats:[["$10","total cost"],["$1.25","per slice"],["90 min","start to finish"],["8","slices"],["175°C","350°F oven"]],
+  sup:"gooey in the<br>middle <em>(08)</em>", bigTitle:"Banana Bread",
+  lede:"Ultra-moist, fudgy, gooey in the center, with a creamy peanut-nougat mousse on top. No caramel or dulce de leche needed.",
+  tags:["ultra-moist","fudgy","gooey center","creamy topping"],
+  keepAwake:"Keep screen on", progress:"{d} of {t} steps done",
+  gatherTitle:"Gather", gatherHint:"Tap each thing as you put it on the counter. Your checks are saved on this device.",
+  ingCount:"{d}/{t} on the counter", toolsTitle:"Tools",
+  costNote:"That's everything, all in. About $1.25 a slice.",
+  stepsTitle:"Let's bake", ovenNote:"Oven 175°C / 350°F · middle rack",
+  now:"You're here", done:"Done", undo:"Undo", startTimer:"Start {m} min timer", pause:"Pause", resume:"Resume", stop:"Stop", min:"min", tipLabel:"Tip",
+  finishTitle:"You did it!", finishText:"Slice it, share it, and save a piece for tomorrow — it gets even moister on day two.",
+  storeTitle:"Keep it", unfrostedT:"Unfrosted", frostedT:"Frosted",
+  footer:"Made at home with $10", reset:"↺ Start over", resetConfirm:"Clear all checks and timers?",
+  timeUp:"Time's up!", ok:"Got it", other:"Other language…",
+  checkBake:"Start checking the bread — toothpick in the cake part, not a Mantecol pocket.",
+  turnOut:"15 minutes in the pan: turn the loaf out onto a rack to finish cooling.",
+  timerDone:"“{s}” is finished.",
+  groups:[
+    {title:"Pan prep", items:[
+      ["1 tsp","Butter, softened","For greasing the pan — no parchment needed"],
+      ["1 tbsp","All-purpose flour","For dusting so the loaf releases cleanly"]]},
+    {title:"Banana bread batter", items:[
+      ["3 medium","Overripe bananas","Heavily speckled or black peels, mashed smooth"],
+      ["115 g · ½ cup","Unsalted butter","Melted and slightly cooled"],
+      ["150 g · ¾ cup packed","Unrefined cane sugar (mascabo)","Natural caramel flavor and extra moisture"],
+      ["1","Large egg","Room temperature"],
+      ["1","Extra egg yolk","Save the white; makes the crumb denser and richer"],
+      ["60 g · 4 tbsp","Plain unsweetened yogurt","The key to a wet, tender crumb"],
+      ["1 tsp","Vanilla extract",""],
+      ["160 g · 1¼ cups","All-purpose flour","Spoon it in — don't pack the cup"],
+      ["1 tsp","Baking soda",""],
+      ["½ tsp","Fine salt",""]]},
+    {title:"Gooey swirl", items:[
+      ["75 g · 3–4 heaping tbsp","Pasta Mantecol (sweet peanut nougat paste)","Optional: stir with 1 tsp yogurt so it swirls easily"]]},
+    {title:"Mantecol-yogurt mousse", items:[
+      ["90 g · 6 tbsp","Plain unsweetened yogurt","A generous 1.5× batch"],
+      ["65 g · 3½–4 tbsp","Pasta Mantecol","Sweetens and thickens the yogurt into a mousse"],
+      ["¾ tsp","Vanilla extract",""],
+      ["1 generous pinch","Fine salt","Balances the sweet Mantecol and tangy yogurt"]]}
+  ],
+  tools:["Narrow loaf pan (~22 × 11 cm)","Large bowl (batter)","Small bowl (frosting)","Fork or potato masher","Whisk or spoon","Rubber spatula","Toothpick or thin knife"],
+  steps:[
+    ["Prep","Preheat the oven and grease the pan","Preheat the oven to 175 °C (350 °F). Rub butter all over the bottom and inner sides of the narrow loaf pan. Add 1 tbsp flour, tilt the pan to coat every surface, and tap out the excess.","A narrow pan keeps the batter deep, so the center stays fudgy instead of drying out."],
+    ["Batter","Mash the bananas, whisk in the wet stuff","In the large bowl, mash the 3 bananas with a fork until mostly smooth. Whisk in the melted butter, mascabo sugar, the whole egg, the extra yolk, 60 g yogurt and 1 tsp vanilla until glossy.","Make sure the butter isn't piping hot, or it'll scramble the egg."],
+    ["Batter","Fold in the dry ingredients — gently","Add the 160 g flour, 1 tsp baking soda and ½ tsp salt. Fold with a spatula just until no dry streaks remain.","Stop the second the flour disappears. Overmixing makes it tough."],
+    ["Assembly","Layer the batter and swirl the Mantecol","Pour half the batter into the pan. Drop half the Mantecol in small spoonfuls and drag a knife through in a figure-eight. Add the rest of the batter, dot the remaining Mantecol, and swirl lightly once more.","Too stiff to swirl? Mix the Mantecol with 1 tsp yogurt in a cup first."],
+    ["Bake","Bake until golden at the edges and fudgy inside","Bake on the middle rack for 42–48 minutes. From minute 42, poke a toothpick into the cake part (not a Mantecol pocket). Pull it out when the toothpick has a few moist crumbs — not wet batter, and not totally dry.","Taking it out a little early is the secret to a gooey loaf once it cools."],
+    ["Cool","Let it cool completely","Rest the loaf in the pan 15–20 minutes so it sets, then turn it out onto a plate or rack and let it cool to room temperature.","Never frost a warm loaf — the yogurt will melt and run."],
+    ["Frosting","Whip the Mantecol mousse and top","In the small bowl, mash the Mantecol with just 1 tbsp of the yogurt, the vanilla and the pinch of salt until smooth. Gently fold in the other 5 tbsp yogurt until thick and airy. Spread generously over the cooled loaf.","Loosening the Mantecol with one spoon of yogurt first means no lumps."]
+  ],
+  unfrosted:"Wrapped, at room temperature, up to 3 days. It actually gets moister on day 2.",
+  frosted:"Airtight container in the fridge, up to 4 days (because of the yogurt topping)."
+},
+es:{
+  kicker:"Receta N° 10 · hecha en casa", logoTop:"el mejor de $10", tagline:"El budín de banana más húmedo que vas a hacer — por diez dólares.",
+  intro:"Bananas bien maduras, una cucharada de yogur y un remolino de Pasta Mantecol. Tachá cada cosa a medida que avanzás, poné timers desde cada paso y no lo pienses demasiado.",
+  start:"A hornear", total:"en total", photoCaption:"tres budines, un domingo",
+  stats:[["$10","costo total"],["$1,25","por porción"],["90 min","de principio a fin"],["8","porciones"],["175°C","horno 350°F"]],
+  sup:"húmedo en el<br>centro <em>(08)</em>", bigTitle:"Budín de Banana",
+  lede:"Súper húmedo, denso, con centro cremoso y una mousse de Mantecol arriba. Sin caramelo ni dulce de leche.",
+  tags:["súper húmedo","denso","centro cremoso","cobertura cremosa"],
+  keepAwake:"Pantalla encendida", progress:"{d} de {t} pasos listos",
+  gatherTitle:"Juntá todo", gatherHint:"Tocá cada cosa cuando la pongas en la mesada. Se guarda en este dispositivo.",
+  ingCount:"{d}/{t} en la mesada", toolsTitle:"Utensilios",
+  costNote:"Eso es todo, completo. Más o menos $1,25 la porción.",
+  stepsTitle:"A hornear", ovenNote:"Horno 175°C / 350°F · rejilla del medio",
+  now:"Estás acá", done:"Listo", undo:"Deshacer", startTimer:"Timer de {m} min", pause:"Pausa", resume:"Seguir", stop:"Parar", min:"min", tipLabel:"Tip",
+  finishTitle:"¡Lo lograste!", finishText:"Cortalo, compartilo y guardá un pedazo para mañana — al segundo día queda todavía más húmedo.",
+  storeTitle:"Cómo guardarlo", unfrostedT:"Sin cobertura", frostedT:"Con cobertura",
+  footer:"Hecho en casa con $10", reset:"↺ Empezar de nuevo", resetConfirm:"¿Borrar todos los checks y timers?",
+  timeUp:"¡Tiempo!", ok:"Entendido", other:"Otro idioma…",
+  checkBake:"Empezá a chequear: palillo en la parte de budín, no en un bolsillo de Mantecol.",
+  turnOut:"15 minutos en el molde: desmoldá sobre una rejilla para que termine de enfriarse.",
+  timerDone:"“{s}” terminó.",
+  groups:[
+    {title:"Preparar el molde", items:[
+      ["1 cdta","Manteca blanda","Para enmantecar el molde — no hace falta papel"],
+      ["1 cda","Harina 0000","Para enharinar y que desmolde fácil"]]},
+    {title:"Masa del budín", items:[
+      ["3 medianas","Bananas bien maduras","Cáscara muy manchada o negra, pisadas hasta quedar lisas"],
+      ["115 g · ½ taza","Manteca sin sal","Derretida y un poco tibia"],
+      ["150 g · ¾ taza compacta","Azúcar mascabo","Sabor a caramelo natural y más humedad"],
+      ["1","Huevo grande","A temperatura ambiente"],
+      ["1","Yema extra","Guardá la clara; hace la miga más densa y rica"],
+      ["60 g · 4 cdas","Yogur natural sin azúcar","La clave para una miga húmeda y tierna"],
+      ["1 cdta","Esencia de vainilla",""],
+      ["160 g · 1¼ tazas","Harina 0000","Con cuchara — sin apretar la taza"],
+      ["1 cdta","Bicarbonato de sodio",""],
+      ["½ cdta","Sal fina",""]]},
+    {title:"Remolino cremoso", items:[
+      ["75 g · 3–4 cdas colmadas","Pasta Mantecol","Opcional: mezclala con 1 cdta de yogur para que se integre fácil"]]},
+    {title:"Mousse de Mantecol y yogur", items:[
+      ["90 g · 6 cdas","Yogur natural sin azúcar","Una tanda generosa de 1,5×"],
+      ["65 g · 3½–4 cdas","Pasta Mantecol","Endulza y espesa el yogur como una mousse"],
+      ["¾ cdta","Esencia de vainilla",""],
+      ["1 pizca generosa","Sal fina","Equilibra lo dulce del Mantecol y lo ácido del yogur"]]}
+  ],
+  tools:["Budinera angosta (~22 × 11 cm)","Bowl grande (masa)","Bowl chico (cobertura)","Tenedor o pisapapas","Batidor o cuchara","Espátula de goma","Palillo o cuchillo fino"],
+  steps:[
+    ["Preparación","Precalentá el horno y prepará el molde","Precalentá el horno a 175 °C. Enmantecá bien el fondo y los costados de la budinera. Poné 1 cda de harina, inclinala para cubrir todo y sacudí el exceso.","Una budinera angosta mantiene la masa alta, así el centro queda húmedo y no se seca."],
+    ["Masa","Pisá las bananas y sumá lo húmedo","En el bowl grande, pisá las 3 bananas con un tenedor hasta que queden casi lisas. Batí con la manteca derretida, el mascabo, el huevo, la yema extra, 60 g de yogur y 1 cdta de vainilla hasta que brille.","Que la manteca no esté muy caliente, o cocina el huevo."],
+    ["Masa","Integrá los secos — con suavidad","Agregá los 160 g de harina, 1 cdta de bicarbonato y ½ cdta de sal. Mezclá envolviendo con la espátula solo hasta que no queden rastros de harina.","Pará apenas desaparezca la harina. Si mezclás de más, queda duro."],
+    ["Armado","Alterná la masa y el Mantecol","Volcá la mitad de la masa en el molde. Poné la mitad del Mantecol en cucharaditas y pasá un cuchillo haciendo un ocho. Sumá el resto de la masa, el resto del Mantecol, y otro remolino suave.","¿Muy duro para el remolino? Mezclá el Mantecol con 1 cdta de yogur en una taza."],
+    ["Horno","Horneá hasta que esté dorado y húmedo adentro","Horneá en la rejilla del medio 42–48 minutos. Desde el minuto 42, pinchá con un palillo la parte de budín (no un bolsillo de Mantecol). Sacalo cuando salga con algunas migas húmedas — no masa cruda, y no totalmente seco.","Sacarlo un poquito antes es el secreto para que quede súper húmedo al enfriar."],
+    ["Enfriar","Dejalo enfriar por completo","Dejalo en el molde 15–20 minutos para que se asiente, después desmoldalo en un plato o rejilla hasta que esté a temperatura ambiente.","Nunca le pongas la cobertura tibio — el yogur se derrite y se escurre."],
+    ["Cobertura","Hacé la mousse de Mantecol y cubrí","En el bowl chico, pisá el Mantecol con solo 1 cda del yogur, la vainilla y la pizca de sal hasta que esté liso. Incorporá suave las otras 5 cdas de yogur hasta que quede espeso y aireado. Untá generosamente sobre el budín frío.","Aflojar el Mantecol primero con una cucharada de yogur evita los grumos."]
+  ],
+  unfrosted:"Envuelto, a temperatura ambiente, hasta 3 días. Al segundo día queda todavía más húmedo.",
+  frosted:"En un recipiente hermético en la heladera, hasta 4 días (por la cobertura de yogur)."
+},
+pt:{
+  kicker:"Receita N° 10 · feita em casa", logoTop:"o melhor de $10", tagline:"O bolo de banana mais molhadinho que você vai fazer — por dez dólares.",
+  intro:"Bananas bem maduras, uma colher de iogurte e um redemoinho de Pasta Mantecol. Marque cada item conforme avança, ligue timers em cada passo e não complique.",
+  start:"Vamos assar", total:"no total", photoCaption:"três bolos, um domingo",
+  stats:[["$10","custo total"],["$1,25","por fatia"],["90 min","do início ao fim"],["8","fatias"],["175°C","forno 350°F"]],
+  sup:"cremoso no<br>meio <em>(08)</em>", bigTitle:"Bolo de Banana",
+  lede:"Super úmido, denso, com o centro cremoso e uma mousse de Mantecol por cima. Sem caramelo nem doce de leite.",
+  tags:["super úmido","denso","centro cremoso","cobertura cremosa"],
+  keepAwake:"Tela acesa", progress:"{d} de {t} passos feitos",
+  gatherTitle:"Separe tudo", gatherHint:"Toque em cada item quando colocá-lo na bancada. Fica salvo neste aparelho.",
+  ingCount:"{d}/{t} na bancada", toolsTitle:"Utensílios",
+  costNote:"É tudo, completo. Cerca de $1,25 a fatia.",
+  stepsTitle:"Vamos assar", ovenNote:"Forno 175°C / 350°F · grade do meio",
+  now:"Você está aqui", done:"Feito", undo:"Desfazer", startTimer:"Timer de {m} min", pause:"Pausar", resume:"Continuar", stop:"Parar", min:"min", tipLabel:"Dica",
+  finishTitle:"Você conseguiu!", finishText:"Corte, compartilhe e guarde um pedaço para amanhã — no segundo dia fica ainda mais úmido.",
+  storeTitle:"Como guardar", unfrostedT:"Sem cobertura", frostedT:"Com cobertura",
+  footer:"Feito em casa com $10", reset:"↺ Recomeçar", resetConfirm:"Apagar todas as marcações e timers?",
+  timeUp:"Acabou o tempo!", ok:"Entendi", other:"Outro idioma…",
+  checkBake:"Comece a testar: palito na parte do bolo, não num bolsão de Mantecol.",
+  turnOut:"15 minutos na forma: desenforme numa grade para terminar de esfriar.",
+  timerDone:"“{s}” terminou.",
+  groups:[
+    {title:"Preparar a forma", items:[
+      ["1 c. chá","Manteiga amolecida","Para untar a forma — sem papel-manteiga"],
+      ["1 c. sopa","Farinha de trigo","Para enfarinhar e desenformar fácil"]]},
+    {title:"Massa do bolo", items:[
+      ["3 médias","Bananas bem maduras","Casca bem pintada ou preta, amassadas até ficar lisas"],
+      ["115 g · ½ xícara","Manteiga sem sal","Derretida e levemente fria"],
+      ["150 g · ¾ xícara compacta","Açúcar mascavo","Sabor de caramelo natural e mais umidade"],
+      ["1","Ovo grande","Em temperatura ambiente"],
+      ["1","Gema extra","Guarde a clara; deixa o miolo mais denso e rico"],
+      ["60 g · 4 c. sopa","Iogurte natural sem açúcar","O segredo de um miolo úmido e macio"],
+      ["1 c. chá","Essência de baunilha",""],
+      ["160 g · 1¼ xícara","Farinha de trigo","Com colher — sem apertar a xícara"],
+      ["1 c. chá","Bicarbonato de sódio",""],
+      ["½ c. chá","Sal fino",""]]},
+    {title:"Redemoinho cremoso", items:[
+      ["75 g · 3–4 c. sopa cheias","Pasta Mantecol (pasta doce de amendoim)","Opcional: misture com 1 c. chá de iogurte para espalhar fácil"]]},
+    {title:"Mousse de Mantecol e iogurte", items:[
+      ["90 g · 6 c. sopa","Iogurte natural sem açúcar","Uma porção generosa de 1,5×"],
+      ["65 g · 3½–4 c. sopa","Pasta Mantecol","Adoça e engrossa o iogurte como mousse"],
+      ["¾ c. chá","Essência de baunilha",""],
+      ["1 pitada generosa","Sal fino","Equilibra o doce do Mantecol e a acidez do iogurte"]]}
+  ],
+  tools:["Forma de bolo inglês estreita (~22 × 11 cm)","Tigela grande (massa)","Tigela pequena (cobertura)","Garfo ou espremedor","Fouet ou colher","Espátula de silicone","Palito ou faca fina"],
+  steps:[
+    ["Preparo","Preaqueça o forno e unte a forma","Preaqueça o forno a 175 °C. Passe manteiga em todo o fundo e nas laterais da forma. Coloque 1 c. sopa de farinha, incline para cobrir tudo e bata para tirar o excesso.","Uma forma estreita deixa a massa alta, e o centro fica cremoso em vez de secar."],
+    ["Massa","Amasse as bananas e junte os líquidos","Na tigela grande, amasse as 3 bananas com um garfo até quase lisas. Misture a manteiga derretida, o mascavo, o ovo, a gema extra, 60 g de iogurte e 1 c. chá de baunilha até ficar brilhante.","A manteiga não pode estar muito quente, senão cozinha o ovo."],
+    ["Massa","Incorpore os secos — com delicadeza","Junte os 160 g de farinha, 1 c. chá de bicarbonato e ½ c. chá de sal. Misture com a espátula só até não sobrar farinha seca.","Pare assim que a farinha sumir. Misturar demais deixa o bolo duro."],
+    ["Montagem","Alterne a massa e o Mantecol","Despeje metade da massa na forma. Coloque metade do Mantecol em colheradas e passe uma faca fazendo um oito. Adicione o resto da massa, o resto do Mantecol e faça mais um redemoinho leve.","Muito duro? Misture o Mantecol com 1 c. chá de iogurte numa xícara antes."],
+    ["Forno","Asse até dourar nas bordas e ficar úmido dentro","Asse na grade do meio por 42–48 minutos. A partir do minuto 42, espete um palito na parte do bolo (não num bolsão de Mantecol). Retire quando sair com algumas migalhas úmidas — nem massa crua, nem totalmente seco.","Tirar um pouquinho antes é o segredo para ficar cremoso depois de frio."],
+    ["Esfriar","Deixe esfriar por completo","Deixe na forma 15–20 minutos para firmar, depois desenforme num prato ou grade até chegar à temperatura ambiente.","Nunca cubra o bolo morno — o iogurte derrete e escorre."],
+    ["Cobertura","Faça a mousse de Mantecol e cubra","Na tigela pequena, amasse o Mantecol com só 1 c. sopa do iogurte, a baunilha e a pitada de sal até ficar liso. Incorpore com delicadeza as outras 5 c. sopa de iogurte até ficar espesso e aerado. Espalhe generosamente sobre o bolo frio.","Soltar o Mantecol primeiro com uma colher de iogurte evita grumos."]
+  ],
+  unfrosted:"Embrulhado, em temperatura ambiente, até 3 dias. No segundo dia fica ainda mais úmido.",
+  frosted:"Em pote hermético na geladeira, até 4 dias (por causa da cobertura de iogurte)."
+},
+fr:{
+  kicker:"Recette N° 10 · fait maison", logoTop:"le meilleur à 10 $", tagline:"Le banana bread le plus fondant que vous ferez jamais — pour dix dollars.",
+  intro:"Des bananes bien mûres, une cuillère de yaourt et un tourbillon de Pasta Mantecol. Cochez au fur et à mesure, lancez les minuteurs depuis chaque étape, et ne vous prenez pas la tête.",
+  start:"On s'y met", total:"au total", photoCaption:"trois cakes, un dimanche",
+  stats:[["10 $","coût total"],["1,25 $","par tranche"],["90 min","du début à la fin"],["8","tranches"],["175°C","four 350°F"]],
+  sup:"fondant au<br>cœur <em>(08)</em>", bigTitle:"Banana Bread",
+  lede:"Ultra moelleux, dense, fondant au centre, avec une mousse crémeuse au nougat de cacahuète. Sans caramel ni confiture de lait.",
+  tags:["ultra moelleux","dense","cœur fondant","nappage crémeux"],
+  keepAwake:"Écran allumé", progress:"{d} étapes sur {t}",
+  gatherTitle:"Rassemblez", gatherHint:"Touchez chaque élément quand il est sur le plan de travail. C'est enregistré sur cet appareil.",
+  ingCount:"{d}/{t} sur le plan", toolsTitle:"Ustensiles",
+  costNote:"C'est tout, tout compris. Environ 1,25 $ la tranche.",
+  stepsTitle:"On s'y met", ovenNote:"Four 175°C / 350°F · grille du milieu",
+  now:"Vous êtes ici", done:"Fait", undo:"Annuler", startTimer:"Minuteur {m} min", pause:"Pause", resume:"Reprendre", stop:"Arrêter", min:"min", tipLabel:"Astuce",
+  finishTitle:"Bravo !", finishText:"Tranchez, partagez, et gardez-en un morceau pour demain — il est encore plus moelleux le deuxième jour.",
+  storeTitle:"Conservation", unfrostedT:"Sans nappage", frostedT:"Avec nappage",
+  footer:"Fait maison pour 10 $", reset:"↺ Recommencer", resetConfirm:"Effacer toutes les coches et minuteurs ?",
+  timeUp:"C'est l'heure !", ok:"Compris", other:"Autre langue…",
+  checkBake:"Commencez à vérifier : cure-dent dans la partie gâteau, pas dans une poche de Mantecol.",
+  turnOut:"15 minutes dans le moule : démoulez sur une grille pour finir de refroidir.",
+  timerDone:"« {s} » est terminé.",
+  groups:[
+    {title:"Préparer le moule", items:[
+      ["1 c. à café","Beurre mou","Pour beurrer le moule — pas besoin de papier"],
+      ["1 c. à soupe","Farine T45","Pour fariner et démouler facilement"]]},
+    {title:"Pâte", items:[
+      ["3 moyennes","Bananes très mûres","Peau très tachetée ou noire, écrasées bien lisses"],
+      ["115 g · ½ tasse","Beurre doux","Fondu et légèrement refroidi"],
+      ["150 g · ¾ tasse tassée","Sucre de canne complet (mascobado)","Goût de caramel naturel et plus de moelleux"],
+      ["1","Gros œuf","À température ambiante"],
+      ["1","Jaune d'œuf en plus","Gardez le blanc ; mie plus dense et riche"],
+      ["60 g · 4 c. à soupe","Yaourt nature non sucré","Le secret d'une mie humide et tendre"],
+      ["1 c. à café","Extrait de vanille",""],
+      ["160 g · 1¼ tasse","Farine T45","À la cuillère — sans tasser"],
+      ["1 c. à café","Bicarbonate de soude",""],
+      ["½ c. à café","Sel fin",""]]},
+    {title:"Tourbillon fondant", items:[
+      ["75 g · 3–4 c. à soupe bombées","Pasta Mantecol (pâte de nougat à la cacahuète)","Facultatif : mélangez avec 1 c. à café de yaourt pour l'assouplir"]]},
+    {title:"Mousse Mantecol-yaourt", items:[
+      ["90 g · 6 c. à soupe","Yaourt nature non sucré","Une généreuse dose × 1,5"],
+      ["65 g · 3½–4 c. à soupe","Pasta Mantecol","Sucre et épaissit le yaourt en mousse"],
+      ["¾ c. à café","Extrait de vanille",""],
+      ["1 belle pincée","Sel fin","Équilibre le sucré du Mantecol et l'acidité du yaourt"]]}
+  ],
+  tools:["Moule à cake étroit (~22 × 11 cm)","Grand saladier (pâte)","Petit bol (nappage)","Fourchette ou presse-purée","Fouet ou cuillère","Maryse","Cure-dent ou couteau fin"],
+  steps:[
+    ["Préparation","Préchauffez le four et beurrez le moule","Préchauffez le four à 175 °C. Beurrez bien le fond et les côtés du moule. Ajoutez 1 c. à soupe de farine, inclinez pour tout couvrir et tapotez l'excédent.","Un moule étroit garde la pâte haute : le centre reste fondant au lieu de sécher."],
+    ["Pâte","Écrasez les bananes, ajoutez les liquides","Dans le grand saladier, écrasez les 3 bananes à la fourchette. Fouettez avec le beurre fondu, le sucre, l'œuf, le jaune en plus, 60 g de yaourt et 1 c. à café de vanille jusqu'à ce que ce soit brillant.","Le beurre ne doit pas être brûlant, sinon il cuit l'œuf."],
+    ["Pâte","Incorporez les ingrédients secs — doucement","Ajoutez les 160 g de farine, 1 c. à café de bicarbonate et ½ c. à café de sel. Mélangez à la maryse juste jusqu'à ce qu'il n'y ait plus de traces de farine.","Arrêtez dès que la farine disparaît. Trop mélanger rend le cake dur."],
+    ["Montage","Alternez pâte et Mantecol","Versez la moitié de la pâte dans le moule. Déposez la moitié du Mantecol en petites cuillerées et tracez un huit avec un couteau. Ajoutez le reste de pâte, le reste de Mantecol, et un dernier tourbillon léger.","Trop ferme ? Mélangez d'abord le Mantecol avec 1 c. à café de yaourt."],
+    ["Cuisson","Cuisez jusqu'à ce que les bords dorent","Enfournez sur la grille du milieu 42 à 48 minutes. Dès 42 minutes, piquez un cure-dent dans la partie gâteau (pas dans une poche de Mantecol). Sortez-le quand il ressort avec quelques miettes humides — ni pâte crue, ni totalement sec.","Le sortir un peu tôt, c'est le secret d'un cœur fondant une fois refroidi."],
+    ["Repos","Laissez refroidir complètement","Laissez 15–20 minutes dans le moule pour qu'il se tienne, puis démoulez sur une assiette ou une grille jusqu'à température ambiante.","Ne nappez jamais un cake tiède — le yaourt fond et coule."],
+    ["Nappage","Fouettez la mousse et nappez","Dans le petit bol, écrasez le Mantecol avec seulement 1 c. à soupe du yaourt, la vanille et la pincée de sel jusqu'à ce que ce soit lisse. Incorporez doucement les 5 c. à soupe de yaourt restantes. Étalez généreusement sur le cake refroidi.","Détendre d'abord le Mantecol avec une cuillère de yaourt évite les grumeaux."]
+  ],
+  unfrosted:"Emballé, à température ambiante, jusqu'à 3 jours. Il est encore plus moelleux le 2e jour.",
+  frosted:"Dans une boîte hermétique au réfrigérateur, jusqu'à 4 jours (à cause du yaourt)."
+},
+it:{
+  kicker:"Ricetta N° 10 · fatta in casa", logoTop:"il miglior da $10", tagline:"Il banana bread più umido che farai mai — per dieci dollari.",
+  intro:"Banane mature, un cucchiaio di yogurt e un vortice di Pasta Mantecol. Spunta tutto man mano, avvia i timer da ogni passaggio e non pensarci troppo.",
+  start:"Si inforna", total:"in tutto", photoCaption:"tre plumcake, una domenica",
+  stats:[["$10","costo totale"],["$1,25","a fetta"],["90 min","dall'inizio alla fine"],["8","fette"],["175°C","forno 350°F"]],
+  sup:"morbido al<br>centro <em>(08)</em>", bigTitle:"Banana Bread",
+  lede:"Super umido, fondente, con il cuore morbido e una mousse cremosa al torrone di arachidi. Niente caramello né dulce de leche.",
+  tags:["super umido","fondente","cuore morbido","copertura cremosa"],
+  keepAwake:"Schermo acceso", progress:"{d} di {t} passaggi fatti",
+  gatherTitle:"Prepara tutto", gatherHint:"Tocca ogni cosa quando la metti sul piano. Resta salvato su questo dispositivo.",
+  ingCount:"{d}/{t} sul piano", toolsTitle:"Attrezzi",
+  costNote:"È tutto, compreso tutto. Circa $1,25 a fetta.",
+  stepsTitle:"Si inforna", ovenNote:"Forno 175°C / 350°F · ripiano centrale",
+  now:"Sei qui", done:"Fatto", undo:"Annulla", startTimer:"Timer {m} min", pause:"Pausa", resume:"Riprendi", stop:"Ferma", min:"min", tipLabel:"Consiglio",
+  finishTitle:"Ce l'hai fatta!", finishText:"Taglia, condividi e tieni una fetta per domani — il secondo giorno è ancora più umido.",
+  storeTitle:"Conservazione", unfrostedT:"Senza copertura", frostedT:"Con copertura",
+  footer:"Fatto in casa con $10", reset:"↺ Ricomincia", resetConfirm:"Cancellare tutte le spunte e i timer?",
+  timeUp:"Tempo scaduto!", ok:"Ok", other:"Altra lingua…",
+  checkBake:"Inizia a controllare: stecchino nella parte di impasto, non in una tasca di Mantecol.",
+  turnOut:"15 minuti nello stampo: sformalo su una griglia per finire di raffreddare.",
+  timerDone:"“{s}” è finito.",
+  groups:[
+    {title:"Preparare lo stampo", items:[
+      ["1 cucchiaino","Burro morbido","Per imburrare lo stampo — niente carta forno"],
+      ["1 cucchiaio","Farina 00","Per infarinare e sformare facilmente"]]},
+    {title:"Impasto", items:[
+      ["3 medie","Banane molto mature","Buccia molto macchiata o nera, schiacciate lisce"],
+      ["115 g · ½ tazza","Burro senza sale","Fuso e leggermente intiepidito"],
+      ["150 g · ¾ tazza pressata","Zucchero di canna integrale (mascobado)","Sapore di caramello naturale e più umidità"],
+      ["1","Uovo grande","A temperatura ambiente"],
+      ["1","Tuorlo in più","Tieni l'albume; mollica più densa e ricca"],
+      ["60 g · 4 cucchiai","Yogurt bianco non zuccherato","Il segreto di una mollica umida e tenera"],
+      ["1 cucchiaino","Estratto di vaniglia",""],
+      ["160 g · 1¼ tazze","Farina 00","Col cucchiaio — senza pressare"],
+      ["1 cucchiaino","Bicarbonato",""],
+      ["½ cucchiaino","Sale fino",""]]},
+    {title:"Vortice cremoso", items:[
+      ["75 g · 3–4 cucchiai colmi","Pasta Mantecol (crema dolce di torrone alle arachidi)","Facoltativo: mescolala con 1 cucchiaino di yogurt per ammorbidirla"]]},
+    {title:"Mousse Mantecol e yogurt", items:[
+      ["90 g · 6 cucchiai","Yogurt bianco non zuccherato","Una dose generosa × 1,5"],
+      ["65 g · 3½–4 cucchiai","Pasta Mantecol","Addolcisce e addensa lo yogurt in una mousse"],
+      ["¾ cucchiaino","Estratto di vaniglia",""],
+      ["1 pizzico generoso","Sale fino","Bilancia il dolce del Mantecol e l'acidità dello yogurt"]]}
+  ],
+  tools:["Stampo da plumcake stretto (~22 × 11 cm)","Ciotola grande (impasto)","Ciotola piccola (copertura)","Forchetta o schiacciapatate","Frusta o cucchiaio","Spatola in silicone","Stecchino o coltello sottile"],
+  steps:[
+    ["Preparazione","Preriscalda il forno e imburra lo stampo","Preriscalda il forno a 175 °C. Imburra bene fondo e lati dello stampo. Aggiungi 1 cucchiaio di farina, inclina per coprire tutto e batti via l'eccesso.","Uno stampo stretto tiene l'impasto alto: il centro resta morbido invece di seccarsi."],
+    ["Impasto","Schiaccia le banane e unisci i liquidi","Nella ciotola grande, schiaccia le 3 banane con una forchetta. Sbatti con il burro fuso, lo zucchero, l'uovo, il tuorlo in più, 60 g di yogurt e 1 cucchiaino di vaniglia finché è lucido.","Il burro non deve essere bollente, o cuoce l'uovo."],
+    ["Impasto","Incorpora gli ingredienti secchi — piano","Aggiungi i 160 g di farina, 1 cucchiaino di bicarbonato e ½ cucchiaino di sale. Mescola con la spatola solo finché non restano tracce di farina.","Fermati appena sparisce la farina. Mescolare troppo lo rende duro."],
+    ["Assemblaggio","Alterna impasto e Mantecol","Versa metà impasto nello stampo. Aggiungi metà del Mantecol a cucchiaini e passa un coltello disegnando un otto. Versa il resto dell'impasto, il resto del Mantecol e fai un ultimo vortice leggero.","Troppo duro? Mescola prima il Mantecol con 1 cucchiaino di yogurt."],
+    ["Cottura","Cuoci finché i bordi sono dorati","Cuoci sul ripiano centrale per 42–48 minuti. Dal minuto 42, infila uno stecchino nella parte di impasto (non in una tasca di Mantecol). Sforna quando esce con qualche briciola umida — non impasto crudo, e non del tutto asciutto.","Sfornarlo un po' prima è il segreto per un cuore morbido da freddo."],
+    ["Raffreddare","Lascialo raffreddare del tutto","Lascialo nello stampo 15–20 minuti perché si assesti, poi sformalo su un piatto o una griglia fino a temperatura ambiente.","Mai mettere la copertura sul dolce tiepido — lo yogurt si scioglie e cola."],
+    ["Copertura","Monta la mousse di Mantecol e copri","Nella ciotola piccola, schiaccia il Mantecol con solo 1 cucchiaio dello yogurt, la vaniglia e il pizzico di sale finché è liscio. Incorpora piano gli altri 5 cucchiai di yogurt finché è denso e soffice. Spalma generosamente sul dolce freddo.","Ammorbidire prima il Mantecol con un cucchiaio di yogurt evita i grumi."]
+  ],
+  unfrosted:"Avvolto, a temperatura ambiente, fino a 3 giorni. Il secondo giorno è ancora più umido.",
+  frosted:"In un contenitore ermetico in frigo, fino a 4 giorni (per via dello yogurt)."
+}};
+
+/* ============================================================ */
+const KEY = "bb10-v1";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = (s, o) => s.replace(/\{(\w)\}/g, (_, k) => o[k]);
+const CHECK = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg>';
+
+let S = {};
+try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e) {}
+S.checks ||= {}; S.steps ||= {}; S.timers ||= {};
+if (!S.lang) {
+  const nav = (navigator.languages || [navigator.language || "en"]).map(l => l.slice(0,2));
+  S.lang = nav.find(l => T[l]) || "en";
+}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e) {} };
+const L = () => T[S.lang];
+
+/* ---------- render ---------- */
+function render() {
+  const t = L();
+  document.documentElement.lang = S.lang;
+  document.querySelectorAll("[data-t]").forEach(el => {
+    const v = t[el.dataset.t];
+    if (v != null) el.innerHTML = el.dataset.t === "sup" ? v : esc(v);
+  });
+  $("#heroImg").alt = t.photoCaption;
+
+  $("#langSel").innerHTML = Object.entries(LANGS).map(([k,v]) =>
+    `<option value="${k}"${k===S.lang?" selected":""}>${v}</option>`).join("") +
+    `<option value="__other">${esc(t.other)}</option>`;
+
+  $("#stats").innerHTML = t.stats.map(([b,s]) => `<div class="stat"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  $("#tags").innerHTML = t.tags.map(x => `<span class="pill">${esc(x)}</span>`).join("");
+
+  const item = (id, qty, name, note) => `<li><label>
+      <input type="checkbox" data-check="${id}"${S.checks[id]?" checked":""}>
+      <span class="box">${CHECK}</span>
+      <span class="item-line">${qty?`<span class="qty">${esc(qty)}</span>`:""}<b>${esc(name)}</b>${note?`<span class="note">${esc(note)}</span>`:""}</span>
+    </label></li>`;
+
+  $("#ingredients").innerHTML = t.groups.map((g, gi) => `<div class="group">
+      <h3>${esc(g.title)} <span class="count" data-gcount="${gi}"></span></h3>
+      <ul class="checklist">${g.items.map((it, ii) => item(`i${gi}-${ii}`, ...it)).join("")}</ul></div>`).join("");
+  $("#tools").innerHTML = t.tools.map((x, i) => item(`t${i}`, "", x, "")).join("");
+
+  $("#steps").innerHTML = t.steps.map(([phase, title, desc, tip], i) => {
+    const m = TIMERS[i].min;
+    return `<article class="step" id="step-${i}" data-i="${i}" data-now="${esc(t.now)}">
+      <div class="step-num">${String(i+1).padStart(2,"0")}</div>
+      <div class="step-body">
+        <div class="phase">${esc(phase)} · ${m} ${esc(t.min)}</div>
+        <h3>${esc(title)}</h3>
+        <p>${esc(desc)}</p>
+        <div class="tip">${esc(tip)}</div>
+        <div class="actions">
+          <button class="btn timer-btn" data-act="timer" data-i="${i}"></button>
+          <span class="countdown" data-cd="${i}"></span>
+          <button class="btn done-btn" data-act="done" data-i="${i}"></button>
+        </div>
+      </div>
+      <span class="stamp">✓ ${esc(t.done).toUpperCase()}</span>
+    </article>`;
+  }).join("");
+
+  refresh();
+  tick();
+}
+
+function refresh() {
+  const t = L();
+  // ingredient counts
+  let got = 0, all = 0;
+  t.groups.forEach((g, gi) => {
+    const n = g.items.filter((_, ii) => S.checks[`i${gi}-${ii}`]).length;
+    got += n; all += g.items.length;
+    const el = document.querySelector(`[data-gcount="${gi}"]`);
+    if (el) el.textContent = `${n}/${g.items.length}`;
+  });
+  $("#ingCount").textContent = fmt(t.ingCount, {d:got, t:all});
+  $("#toolCount").textContent = `${t.tools.filter((_, i) => S.checks["t"+i]).length}/${t.tools.length}`;
+
+  // steps
+  const total = t.steps.length;
+  const doneCount = t.steps.filter((_, i) => S.steps[i]).length;
+  const active = t.steps.findIndex((_, i) => !S.steps[i]);
+  document.querySelectorAll(".step").forEach(el => {
+    const i = +el.dataset.i;
+    el.classList.toggle("done", !!S.steps[i]);
+    el.classList.toggle("active", i === active);
+    el.querySelector('[data-act="done"]').textContent = S.steps[i] ? "↺ " + t.undo : "✓ " + t.done;
+  });
+  $("#progLabel").textContent = fmt(t.progress, {d:doneCount, t:total});
+  $("#progFill").style.width = (doneCount / total * 100) + "%";
+  $("#finish").classList.toggle("show", doneCount === total);
+}
+
+/* ---------- timers ---------- */
+const remaining = tm => tm.paused != null ? tm.paused : tm.end - Date.now();
+const mmss = ms => { const s = Math.max(0, Math.ceil(ms/1000)); return `${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`; };
+
+function startTimer(i) {
+  unlockAudio();
+  const tm = S.timers[i];
+  if (!tm) S.timers[i] = { end: Date.now() + TIMERS[i].min*60000, paused: null, fired: [] };
+  else if (tm.paused != null) { tm.end = Date.now() + tm.paused; tm.paused = null; }
+  else { tm.paused = remaining(tm); }
+  save(); tick();
+}
+function stopTimer(i) { delete S.timers[i]; save(); tick(); }
+
+function tick() {
+  const t = L();
+  let dock = "";
+  TIMERS.forEach((cfg, i) => {
+    const tm = S.timers[i];
+    const btn = document.querySelector(`[data-act="timer"][data-i="${i}"]`);
+    const cd = document.querySelector(`[data-cd="${i}"]`);
+    if (!tm) {
+      if (btn) { btn.textContent = "⏱ " + fmt(t.startTimer, {m:cfg.min}); btn.classList.remove("running"); }
+      if (cd) cd.textContent = "";
+      return;
+    }
+    const rem = remaining(tm);
+    const total = cfg.min * 60000;
+    (cfg.alerts || []).forEach((a, ai) => {
+      if (total - rem >= a.at*60000 && !tm.fired.includes(ai)) { tm.fired.push(ai); save(); ring(a.at + " " + t.min, t[a.key]); }
+    });
+    if (rem <= 0) {
+      const title = t.steps[i][1];
+      delete S.timers[i]; save();
+      ring(t.timeUp, fmt(t.timerDone, {s:title}));
+      tick(); return;
+    }
+    if (btn) { btn.textContent = tm.paused != null ? "▶ " + t.resume : "❚❚ " + t.pause; btn.classList.toggle("running", tm.paused == null); }
+    if (cd) { cd.textContent = mmss(rem); cd.classList.toggle("low", rem < 60000); }
+    dock += `<div class="dock-item"><span class="name">${String(i+1).padStart(2,"0")} · ${esc(t.steps[i][1])}</span>
+      <span class="t">${mmss(rem)}</span>
+      <button class="go" data-act="timer" data-i="${i}" aria-label="${esc(tm.paused!=null?t.resume:t.pause)}">${tm.paused!=null?"▶":"❚❚"}</button>
+      <button data-act="stop" data-i="${i}" aria-label="${esc(t.stop)}">✕</button></div>`;
+  });
+  $("#dock").innerHTML = dock;
+  const running = Object.keys(S.timers).length;
+  document.title = running ? `⏱ ${mmss(Math.min(...Object.values(S.timers).map(remaining)))} · Best $10 Banana Bread` : "Best $10 Banana Bread Recipe";
+}
+setInterval(tick, 500);
+
+/* ---------- alarm sound ---------- */
+let ctx, beepLoop;
+function unlockAudio() {
+  try { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === "suspended") ctx.resume(); } catch(e) {}
+}
+function beep() {
+  if (!ctx) return;
+  [0, .22, .44].forEach(off => {
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.type = "triangle"; o.frequency.value = 880;
+    g.gain.setValueAtTime(.0001, ctx.currentTime + off);
+    g.gain.exponentialRampToValueAtTime(.35, ctx.currentTime + off + .02);
+    g.gain.exponentialRampToValueAtTime(.0001, ctx.currentTime + off + .18);
+    o.connect(g).connect(ctx.destination); o.start(ctx.currentTime + off); o.stop(ctx.currentTime + off + .2);
+  });
+}
+function ring(title, text) {
+  $("#alarmTitle").textContent = title;
+  $("#alarmText").textContent = text;
+  $("#alarmOk").textContent = L().ok;
+  $("#alarm").classList.add("show");
+  clearInterval(beepLoop); beep(); beepLoop = setInterval(beep, 1400);
+  if (navigator.vibrate) navigator.vibrate([300,150,300,150,300]);
+  $("#alarmOk").focus();
+}
+$("#alarmOk").onclick = () => { $("#alarm").classList.remove("show"); clearInterval(beepLoop); };
+
+/* ---------- toast ---------- */
+let toastT;
+function toast(msg) { const el = $("#toast"); el.textContent = msg; el.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove("show"), 1800); }
+
+/* ---------- events ---------- */
+document.addEventListener("change", e => {
+  const id = e.target.dataset.check;
+  if (id) { S.checks[id] = e.target.checked; save(); refresh(); }
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-act]");
+  if (!b) return;
+  const i = +b.dataset.i;
+  if (b.dataset.act === "timer") startTimer(i);
+  if (b.dataset.act === "stop") stopTimer(i);
+  if (b.dataset.act === "done") {
+    S.steps[i] = !S.steps[i];
+    if (S.steps[i] && S.timers[i]) delete S.timers[i];
+    save(); refresh(); tick();
+    if (S.steps[i]) {
+      toast("✓ " + L().steps[i][1]);
+      const next = L().steps.findIndex((_, k) => !S.steps[k]);
+      const target = next >= 0 ? $("#step-" + next) : $("#finish");
+      setTimeout(() => target.scrollIntoView({behavior:"smooth", block:"center"}), 250);
+    }
+  }
+});
+$("#langSel").addEventListener("change", e => {
+  if (e.target.value === "__other") {
+    const tl = (navigator.language || "en").slice(0,2);
+    window.open(`https://translate.google.com/translate?sl=en&tl=${tl}&u=${encodeURIComponent(location.href.split("#")[0])}`, "_blank", "noopener");
+    e.target.value = S.lang; return;
+  }
+  S.lang = e.target.value; save(); render();
+});
+$("#resetBtn").addEventListener("click", () => {
+  if (!confirm(L().resetConfirm)) return;
+  S.checks = {}; S.steps = {}; S.timers = {}; save(); render();
+  window.scrollTo({top:0, behavior:"smooth"});
+});
+
+/* ---------- keep screen awake while cooking ---------- */
+let lock = null, wantLock = false;
+async function getLock() { try { lock = await navigator.wakeLock.request("screen"); lock.addEventListener("release", () => { lock = null; }); } catch(e) { wantLock = false; } updWake(); }
+function updWake() { $("#wakeBtn").setAttribute("aria-pressed", String(wantLock)); }
+$("#wakeBtn").addEventListener("click", async () => {
+  if (!("wakeLock" in navigator)) { toast("—"); return; }
+  wantLock = !wantLock;
+  if (wantLock) await getLock(); else { lock && lock.release(); updWake(); }
+});
+document.addEventListener("visibilitychange", () => { if (wantLock && !lock && document.visibilityState === "visible") getLock(); });
+
+render();
+</script>
+</body>
+</html>
